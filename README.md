@@ -1,3 +1,66 @@
+
+##Project Description
+
+The Countries Visit App is an interactive React application that allows users to mark countries as visited and manage their visited list. Users can explore a list of countries such as India, Australia, and Canada, mark them as visited, and remove them from the visited section dynamically.
+
+The application updates in real-time, providing a smooth and responsive user experience. 
+
+##Features
+
+Features
+
+🌍 View Countries List
+Displays a list of all available countries.
+
+✅ Mark as Visited
+Click the “Visit” button to add a country to the visited list.
+
+❌ Remove from Visited
+Remove a country from the visited section with a button click.
+
+🔄 Dynamic UI Updates
+Automatically updates UI using React state.
+
+🚫 Empty State Handling
+Displays “No Visited Countries” when the list is empty.
+
+🖼 Image Display
+Shows country images in the visited section.
+
+##Technologies Used
+
+⚛️ React JS – Component-based UI development
+
+🎨 CSS – Styling and layout
+
+🧠 JavaScript (ES6) – Logic and state handling
+
+🔄 React Hooks (useState) – State management 
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/vist-countries.git
+2. Go to project folder "cd vist-countries"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+   
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/vist-countries
+
+##⚙️ How It Works (Short)
+
+Initially, all countries are shown
+
+Clicking Visit → moves country to visited section
+
+Clicking Remove → moves it back
+
+UI updates instantly without refresh
+
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
